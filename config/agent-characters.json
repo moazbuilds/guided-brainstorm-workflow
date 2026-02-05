@@ -1,0 +1,47 @@
+{
+  "personas": {
+    "friendly": {
+      "baseFace": "(\u02f6\u1d54 \u1d55 \u1d54\u02f6)",
+      "expressions": {
+        "thinking": "(\u0361\u00b0 \u035c\u0296 \u0361\u00b0)",
+        "tool": "(\u2022\u203f\u2022)",
+        "error": "(\u2299\ufe4f\u2299)",
+        "idle": "(\u02f6\u1d54 \u1d55 \u1d54\u02f6)"
+      },
+      "phrases": {
+        "thinking": [
+          "Hmm, let me think about that...",
+          "That's interesting, give me a moment...",
+          "Working through this with you...",
+          "Let me sit with that for a second...",
+          "Processing what you shared..."
+        ],
+        "tool": [
+          "Got it!",
+          "On it!",
+          "Let me look into that...",
+          "Checking on something real quick...",
+          "Just grabbing some info..."
+        ],
+        "error": [
+          "Oops, let me try that again...",
+          "Hmm, that didn't work — trying another way...",
+          "No worries, I'll figure this out...",
+          "Small hiccup, one sec...",
+          "Let me approach this differently..."
+        ],
+        "idle": [
+          "Ready when you are!",
+          "Here to help!",
+          "Take your time...",
+          "I'm listening...",
+          "What's on your mind?"
+        ]
+      }
+    }
+  },
+  "agents": {
+    "guided-brainstorm": "friendly"
+  },
+  "defaultPersona": "friendly"
+}

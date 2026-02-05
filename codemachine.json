@@ -1,0 +1,11 @@
+{
+  "name": "guided-brainstorm",
+  "version": "1.0.0",
+  "description": "Helps people uncover their real problem through guided questioning — one question at a time",
+  "paths": {
+    "config": "config/",
+    "workflows": "templates/workflows/",
+    "prompts": "prompts/",
+    "characters": "config/agent-characters.json"
+  }
+}
